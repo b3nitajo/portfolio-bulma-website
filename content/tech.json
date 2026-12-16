@@ -51,11 +51,7 @@
     "paragraphs": [
       "I studied at the University of Kansas and the University of Missouri-Kansas City, where I picked up a love for programming in HTML, CSS and JavaScript.",
       "I've built variable data solutions that streamline marketing materials, managed more than 30 e-commerce sites, shipped new features and provided ongoing technical support."
-    ],
-    "resume": {
-      "href": "/benita-jones-resume.pdf",
-      "label": "Download my resume (PDF)"
-    }
+    ]
   },
   "skills": [
     {
