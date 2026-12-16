@@ -1,12 +1,12 @@
 <%- include('../partials/head') %>
 <%- include('../partials/header') %>
-<nav class="container breadcrumb-wrap" aria-label="Breadcrumb">
-  <ol class="crumbs">
-    <li><a href="/work"><%= site.work.title %></a></li>
-    <li><a href="/work/<%= item.slug %>" aria-current="page"><%= item.title %></a></li>
-  </ol>
-</nav>
 <article class="section container work-detail">
+  <nav class="breadcrumb-wrap" aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/work"><%= site.work.title %></a></li>
+      <li><a href="/work/<%= item.slug %>" aria-current="page"><%= item.title %></a></li>
+    </ol>
+  </nav>
   <div class="columns is-variable is-8">
     <div class="column is-7">
       <figure>
