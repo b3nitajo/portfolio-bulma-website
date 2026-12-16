@@ -1,0 +1,37 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<section class="page-header">
+  <div class="container">
+    <h1 class="title is-1"><%= site.work.title %></h1>
+    <p class="subtitle"><%= site.work.intro %></p>
+  </div>
+</section>
+<section class="section container">
+  <div class="view-toggle" role="group" aria-label="Layout" hidden>
+    <button type="button" class="button is-small" data-view="grid" aria-pressed="true">Tiles</button>
+    <button type="button" class="button is-small" data-view="list" aria-pressed="false">List</button>
+  </div>
+  <% const grouped = site.work.categories.length > 1 && site.id === 'art'; %>
+  <% if (grouped) { %>
+    <nav aria-label="Portfolio categories" class="mb-5">
+      <ul class="category-links" role="list">
+        <% site.work.categories.forEach(function (c) { %><li><a href="#<%= c.toLowerCase().replace(/[^a-z0-9]+/g, '-') %>"><%= c %></a></li><% }) %>
+      </ul>
+    </nav>
+    <% site.work.categories.forEach(function (c) { const id = c.toLowerCase().replace(/[^a-z0-9]+/g, '-'); %>
+      <section aria-labelledby="<%= id %>" class="mb-6">
+        <h2 id="<%= id %>" class="title is-3"><%= c %></h2>
+        <ul class="tile-grid" role="list" data-layout>
+          <% site.work.items.filter(function (i) { return i.category === c; }).forEach(function (item) { %>
+            <li><%- include('../partials/tile', { item: item, headingLevel: 'h3' }) %></li>
+          <% }) %>
+        </ul>
+      </section>
+    <% }) %>
+  <% } else { %>
+    <ul class="tile-grid" role="list" data-layout>
+      <% site.work.items.forEach(function (item) { %><li><%- include('../partials/tile', { item: item, headingLevel: 'h2' }) %></li><% }) %>
+    </ul>
+  <% } %>
+</section>
+<%- include('../partials/footer') %>

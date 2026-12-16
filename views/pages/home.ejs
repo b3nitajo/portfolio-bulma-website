@@ -1,0 +1,78 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<section class="hero is-black is-medium" aria-labelledby="hero-title">
+  <div class="hero-body container">
+    <p class="eyebrow"><%= site.hero.eyebrow %></p>
+    <h1 id="hero-title" class="title is-1"><%= site.hero.title %></h1>
+    <p class="subtitle lead"><%= site.hero.body %></p>
+    <div class="buttons">
+      <a class="button is-primary is-medium" href="<%= site.hero.cta.href %>"><%= site.hero.cta.label %></a>
+      <a class="button is-white is-outlined is-medium" href="<%= site.hero.secondary.href %>"><%= site.hero.secondary.label %></a>
+    </div>
+  </div>
+</section>
+
+<section class="section container" aria-labelledby="services-title">
+  <h2 id="services-title" class="title is-2">Services</h2>
+  <ul class="service-grid" role="list">
+    <% site.services.forEach(function (s) { %>
+      <li class="service-card">
+        <h3 class="title is-5"><%= s.name %></h3>
+        <p><%= s.summary %></p>
+      </li>
+    <% }) %>
+  </ul>
+  <p><a class="arrow-link" href="/services">All services and what's included</a></p>
+</section>
+
+<section class="section section-alt" aria-labelledby="featured-title">
+  <div class="container">
+    <h2 id="featured-title" class="title is-2">Recent work</h2>
+    <ul class="tile-grid" role="list">
+      <% featured.forEach(function (item) { %><li><%- include('../partials/tile', { item: item, headingLevel: 'h3' }) %></li><% }) %>
+    </ul>
+    <p><a class="arrow-link" href="/work">See all work</a></p>
+  </div>
+</section>
+
+<section class="section container" aria-labelledby="about-title">
+  <div class="columns is-variable is-8">
+    <div class="column is-7">
+      <h2 id="about-title" class="title is-2"><%= site.about.title %></h2>
+      <div class="content">
+        <% site.about.paragraphs.forEach(function (p) { %><p><%= p %></p><% }) %>
+      </div>
+      <% if (site.about.resume) { %><p><a class="button is-dark" href="<%= site.about.resume.href %>"><%= site.about.resume.label %></a></p><% } %>
+    </div>
+    <div class="column">
+      <h3 class="title is-4">Skills</h3>
+      <dl class="skills">
+        <% site.skills.forEach(function (g) { %>
+          <dt><%= g.group %></dt>
+          <dd><%= g.items.join(', ') %></dd>
+        <% }) %>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<% if (site.clients.items.length) { %>
+<section class="section section-alt" aria-labelledby="clients-title">
+  <div class="container">
+    <h2 id="clients-title" class="title is-2"><%= site.clients.title %></h2>
+    <p class="mb-4"><%= site.clients.intro %></p>
+    <ul class="client-list" role="list">
+      <% site.clients.items.forEach(function (c) { %><li><%= c %></li><% }) %>
+    </ul>
+  </div>
+</section>
+<% } %>
+
+<section class="section cta-band" aria-labelledby="cta-title">
+  <div class="container has-text-centered">
+    <h2 id="cta-title" class="title is-2"><%= site.contact.title %></h2>
+    <p class="mb-5"><%= site.contact.intro %></p>
+    <a class="button is-black is-medium" href="/contact">Get in touch</a>
+  </div>
+</section>
+<%- include('../partials/footer') %>

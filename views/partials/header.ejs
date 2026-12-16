@@ -1,0 +1,33 @@
+<header class="site-header">
+  <nav class="navbar is-black container" aria-label="Main">
+    <div class="navbar-brand">
+      <a class="navbar-item brand" href="/"<%- path === '/' ? ' aria-current="page"' : '' %>>
+        <% if (site.brand.logo) { %>
+          <img src="<%= site.brand.logo.src %>" alt="<%= site.brand.logo.alt %>" width="140" height="42">
+        <% } else { %>
+          <span class="brand-name"><%= site.brand.name %></span>
+        <% } %>
+        <% if (site.brand.badge) { %><span class="brand-badge"><%= site.brand.badge %></span><% } %>
+      </a>
+      <% if (site.nav.length) { %>
+      <button type="button" class="navbar-burger" aria-expanded="false" aria-controls="site-menu">
+        <span class="is-sr-only">Menu</span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <% } %>
+    </div>
+    <% if (site.nav.length) { %>
+    <div class="navbar-menu" id="site-menu">
+      <ul class="navbar-end" role="list">
+        <% site.nav.forEach(function (link) {
+             const current = link.href === '/' ? path === '/' : path === link.href || path.startsWith(link.href + '/'); %>
+          <li><a class="navbar-item<%= current ? ' is-active' : '' %>" href="<%= link.href %>"<%- current ? ' aria-current="page"' : '' %>><%= link.label %></a></li>
+        <% }) %>
+        <% const other = site.id === 'tech' ? 'art' : 'tech'; %>
+        <li><a class="navbar-item switch-site" href="<%= crossSiteUrl(other, '/') %>"><%= sites[other].brand.badge %> studio <span aria-hidden="true">&#8599;</span></a></li>
+      </ul>
+    </div>
+    <% } %>
+  </nav>
+</header>
+<main id="main" tabindex="-1">

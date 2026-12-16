@@ -1,0 +1,99 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<%
+  const fields = { name: 'Your name', email: 'Email address', reason: 'What do you need help with?', message: 'Project details' };
+  const errorKeys = Object.keys(errors);
+  const describedBy = function (f, hint) {
+    const ids = [];
+    if (hint) ids.push(f + '-hint');
+    if (errors[f]) ids.push(f + '-error');
+    return ids.length ? ' aria-describedby="' + ids.join(' ') + '"' : '';
+  };
+  const invalid = function (f) { return errors[f] ? ' aria-invalid="true"' : ''; };
+%>
+<section class="page-header">
+  <div class="container">
+    <h1 class="title is-1"><%= site.contact.title %></h1>
+    <p class="subtitle"><%= site.contact.intro %></p>
+  </div>
+</section>
+<section class="section container">
+  <div class="columns">
+    <div class="column is-7">
+      <% if (formError) { %>
+        <div class="notification is-danger is-light" role="alert" tabindex="-1" data-autofocus><%= formError %></div>
+      <% } %>
+      <% if (errorKeys.length) { %>
+        <div class="notification is-danger is-light error-summary" role="alert" tabindex="-1" data-autofocus aria-labelledby="error-summary-title">
+          <h2 id="error-summary-title" class="title is-5">Please fix <%= errorKeys.length === 1 ? 'this problem' : 'these ' + errorKeys.length + ' problems' %></h2>
+          <ul>
+            <% errorKeys.forEach(function (f) { %><li><a href="#<%= f %>"><%= errors[f] %></a></li><% }) %>
+          </ul>
+        </div>
+      <% } %>
+
+      <form method="post" action="/contact" novalidate>
+        <p class="mb-4">All fields are required.</p>
+
+        <div class="field">
+          <label class="label" for="name"><%= fields.name %></label>
+          <% if (errors.name) { %><p class="help is-danger" id="name-error"><%= errors.name %></p><% } %>
+          <div class="control">
+            <input class="input<%= errors.name ? ' is-danger' : '' %>" id="name" name="name" type="text" autocomplete="name" required maxlength="100" value="<%= values.name || '' %>"<%- invalid('name') %><%- describedBy('name') %>>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="email"><%= fields.email %></label>
+          <p class="help" id="email-hint">I'll only use this to reply to you.</p>
+          <% if (errors.email) { %><p class="help is-danger" id="email-error"><%= errors.email %></p><% } %>
+          <div class="control">
+            <input class="input<%= errors.email ? ' is-danger' : '' %>" id="email" name="email" type="email" autocomplete="email" required maxlength="254" value="<%= values.email || '' %>"<%- invalid('email') %><%- describedBy('email', true) %>>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="reason"><%= fields.reason %></label>
+          <% if (errors.reason) { %><p class="help is-danger" id="reason-error"><%= errors.reason %></p><% } %>
+          <div class="control">
+            <div class="select is-fullwidth<%= errors.reason ? ' is-danger' : '' %>">
+              <select id="reason" name="reason" required<%- invalid('reason') %><%- describedBy('reason') %>>
+                <option value="">Choose one</option>
+                <% site.contact.reasons.forEach(function (r) { %><option<%= values.reason === r ? ' selected' : '' %>><%= r %></option><% }) %>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="message"><%= fields.message %></label>
+          <p class="help" id="message-hint">Goals, timeline and budget help me give you a useful answer.</p>
+          <% if (errors.message) { %><p class="help is-danger" id="message-error"><%= errors.message %></p><% } %>
+          <div class="control">
+            <textarea class="textarea<%= errors.message ? ' is-danger' : '' %>" id="message" name="message" rows="7" required maxlength="5000"<%- invalid('message') %><%- describedBy('message', true) %>><%= values.message || '' %></textarea>
+          </div>
+        </div>
+
+        <div class="hp-field" aria-hidden="true">
+          <label for="website">Leave this field empty</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="field mt-5">
+          <div class="control">
+            <button class="button is-primary is-medium" type="submit">Send message</button>
+          </div>
+        </div>
+      </form>
+    </div>
+    <aside class="column is-offset-1" aria-labelledby="other-ways">
+      <h2 id="other-ways" class="title is-5">What happens next</h2>
+      <ol class="steps">
+        <li>I read your message and reply within two business days.</li>
+        <li>We schedule a short call to talk through goals and scope.</li>
+        <li>You get a written proposal with timeline and cost.</li>
+      </ol>
+    </aside>
+  </div>
+</section>
+<%- include('../partials/footer') %>

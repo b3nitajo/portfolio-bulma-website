@@ -1,0 +1,18 @@
+<%# One portfolio item as an <article> tile. Expects: item, headingLevel %>
+<article class="tile-card<%= item.hasPage ? ' has-link' : '' %>">
+  <figure class="tile-media">
+    <img src="<%= item.image.src %>" alt="<%= item.image.alt %>" width="<%= item.image.width %>" height="<%= item.image.height %>" loading="lazy" decoding="async">
+  </figure>
+  <div class="tile-body">
+    <<%= headingLevel %> class="tile-title">
+      <% if (item.hasPage) { %><a href="/work/<%= item.slug %>"><%= item.title %></a><% } else { %><%= item.title %><% } %>
+    </<%= headingLevel %>>
+    <p class="tile-category"><%= item.category %></p>
+    <% if (item.summary) { %><p class="tile-summary"><%= item.summary %></p><% } %>
+    <% if (item.tags) { %>
+      <ul class="tags" role="list" aria-label="Built with">
+        <% item.tags.forEach(function (t) { %><li class="tag"><%= t %></li><% }) %>
+      </ul>
+    <% } %>
+  </div>
+</article>
