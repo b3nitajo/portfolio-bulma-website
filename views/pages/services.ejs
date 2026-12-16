@@ -1,0 +1,26 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<section class="page-header">
+  <div class="container">
+    <h1 class="title is-1">Services</h1>
+    <p class="subtitle"><%= site.brand.tagline %></p>
+  </div>
+</section>
+<section class="section container">
+  <ul class="service-list" role="list">
+    <% site.services.forEach(function (s) { %>
+      <li id="<%= s.slug %>">
+        <article class="service-card">
+          <h2 class="title is-4"><%= s.name %></h2>
+          <p><%= s.summary %></p>
+          <h3 class="is-sr-only">Includes</h3>
+          <ul class="check-list">
+            <% s.points.forEach(function (p) { %><li><%= p %></li><% }) %>
+          </ul>
+        </article>
+      </li>
+    <% }) %>
+  </ul>
+  <p class="mt-5"><a class="button is-primary is-medium" href="/contact"><%= site.contact.title %></a></p>
+</section>
+<%- include('../partials/footer') %>

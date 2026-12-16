@@ -1,0 +1,36 @@
+{
+  "id": "hub",
+  "brand": {
+    "name": "Cultivating Craft",
+    "shortName": "Cultivating Craft",
+    "legalName": "Cultivating Craft LLC",
+    "badge": "",
+    "logo": {
+      "src": "/images/nav-logo.png",
+      "alt": "Cultivating Craft",
+      "width": 500,
+      "height": 150
+    },
+    "tagline": "Web development and graphic design by Benita Jones.",
+    "description": "Cultivating Craft LLC offers web development and accessibility services, and graphic design for brands, events and print.",
+    "ogImage": "/images/logo512.png"
+  },
+  "nav": [],
+  "hero": {
+    "eyebrow": "Welcome to",
+    "title": "The Craft",
+    "body": "Cultivating Craft is two studios under one roof. Choose where you'd like to go."
+  },
+  "doors": [
+    {
+      "site": "tech",
+      "title": "Tech",
+      "body": "Websites, web apps, e-commerce and accessibility."
+    },
+    {
+      "site": "art",
+      "title": "Art",
+      "body": "Logos, branding, flyers, stationery and cards."
+    }
+  ]
+}

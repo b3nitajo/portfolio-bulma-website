@@ -1,0 +1,513 @@
+{
+  "id": "art",
+  "brand": {
+    "name": "Cultivating Craft Art",
+    "shortName": "CC Art",
+    "legalName": "Cultivating Craft LLC",
+    "badge": "Art",
+    "logo": {
+      "src": "/images/nav-logo.png",
+      "alt": "Cultivating Craft",
+      "width": 500,
+      "height": 150
+    },
+    "tagline": "Graphic design for brands, events and print.",
+    "description": "Logo design, brand identity, flyers, stationery and custom cards from Cultivating Craft LLC.",
+    "ogImage": "/images/design/logos_cultivating.png"
+  },
+  "nav": [
+    {
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "href": "/services",
+      "label": "Services"
+    },
+    {
+      "href": "/work",
+      "label": "Work"
+    },
+    {
+      "href": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Breaking down barriers by",
+    "title": "Re-defining design",
+    "body": "I'm Benita Jones, a graphic artist and founder of Cultivating Craft LLC. I create logos, print pieces and event designs that make your brand recognizable on any platform.",
+    "cta": {
+      "href": "/contact",
+      "label": "Request a design"
+    },
+    "secondary": {
+      "href": "/work",
+      "label": "See the portfolio"
+    }
+  },
+  "about": {
+    "title": "About",
+    "paragraphs": [
+      "I design with Adobe Creative Suite (Photoshop, Illustrator, InDesign, XD and After Effects) and bring a background in typography, photography, illustration and painting to every project."
+    ]
+  },
+  "skills": [
+    {
+      "group": "Design",
+      "items": [
+        "Photoshop",
+        "Illustrator",
+        "InDesign",
+        "XD",
+        "After Effects"
+      ]
+    },
+    {
+      "group": "Craft",
+      "items": [
+        "Typography",
+        "Photography",
+        "Illustration",
+        "Painting"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "slug": "branding",
+      "name": "Logo and brand identity",
+      "summary": "Logos and visual identities for businesses, teams and community organizations.",
+      "points": [
+        "Logo concepts and revisions",
+        "Color and type guidance",
+        "Files for print and web"
+      ]
+    },
+    {
+      "slug": "print",
+      "name": "Stationery and print",
+      "summary": "Business cards, brochures, tickets and other printed materials.",
+      "points": [
+        "Business cards",
+        "Brochures",
+        "Event tickets and passes",
+        "Print-ready files"
+      ]
+    },
+    {
+      "slug": "events",
+      "name": "Flyers and posters",
+      "summary": "Eye-catching promotion for games, concerts, speakers and fundraisers.",
+      "points": [
+        "Print and social sizes",
+        "Fast turnaround",
+        "Series styling"
+      ]
+    },
+    {
+      "slug": "cards",
+      "name": "Cards and invitations",
+      "summary": "Custom announcements, invitations and greeting cards.",
+      "points": [
+        "Graduation and wedding announcements",
+        "Save the dates",
+        "Birthday cards"
+      ]
+    }
+  ],
+  "work": {
+    "title": "Design portfolio",
+    "intro": "Logos, flyers, stationery and cards created for clients and community organizations.",
+    "items": [
+      {
+        "slug": "cultivating-craft-logo",
+        "title": "Cultivating Craft",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_cultivating.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Hand-lettered black wordmark reading Cultivating, with <craft> in small code-style type beneath"
+        }
+      },
+      {
+        "slug": "kansas-city-titans-logo",
+        "title": "Kansas City Titans",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_titans.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Two versions of the Titans logo: an armored gladiator mascot above the team name, and a navy and silver Titans wordmark"
+        }
+      },
+      {
+        "slug": "morghan-on-the-beat-logo",
+        "title": "Morghan on the Beat",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_mOnTheBeat.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Black wordmark reading Morghan on the Beat, with 'on the' in a small script"
+        }
+      },
+      {
+        "slug": "critical-social-change-logo",
+        "title": "Critical Social Change Project",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_criticalChange.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Stylized figure in red, orange and brown with raised arms beside the words Critical Social Change Project"
+        }
+      },
+      {
+        "slug": "apc-logo",
+        "title": "Activity and Program Council",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_apc.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Bold yellow APC letters with a blue outline above the words Activity and Program Council"
+        }
+      },
+      {
+        "slug": "fuel-me-now-logo",
+        "title": "Fuel Me Now",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_fuelMeNow.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Orange italic Fuel Me Now wordmark with flame streaks trailing the F"
+        }
+      },
+      {
+        "slug": "burns-cinematographer-logo",
+        "title": "Burns, writer and cinematographer",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_burns.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Black hand-drawn Burns lettering with a film strip woven through it, above Writer/Cinematographer"
+        }
+      },
+      {
+        "slug": "brass-fitness-logo",
+        "title": "Brass Pole, Dance and Fitness",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_brass.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Black script Brass lettering with a dancer silhouette, and Pole, Dance and Fitness in pink"
+        }
+      },
+      {
+        "slug": "umkc-plus-logo",
+        "title": "UMKC PLUS Summer Institute",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_umkclaw.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Black PLUS lettering with a graduation cap on the U, UMKC School of Law mark, and Prelaw Undergraduate Scholars Summer Institute in blue"
+        }
+      },
+      {
+        "slug": "heart-of-kansas-city-logo",
+        "title": "The Heart of Kansas City Foundation",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_hkcf.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Thin line drawing of the Kansas City skyline with a red heart in the middle"
+        }
+      },
+      {
+        "slug": "a-lifes-journey-logo",
+        "title": "A Life's Journey",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_lifesj.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Purple butterfly wing made of puzzle pieces beside the words A Life's Journey"
+        }
+      },
+      {
+        "slug": "awc-logo",
+        "title": "Association for Women of Color",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_awc.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Black AWC monogram with a swirl forming the W, above Association for Women of Color"
+        }
+      },
+      {
+        "slug": "last-nights-regret-logo",
+        "title": "Last Night's Regret",
+        "category": "Logo design",
+        "image": {
+          "src": "/images/design/logos_lnr.png",
+          "width": 600,
+          "height": 325,
+          "alt": "Bold black LNR letters with an arrow and the band's web address"
+        }
+      },
+      {
+        "slug": "titans-mini-camp-flyer",
+        "title": "Titans Mini Camp",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_titans_minicamp.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Mini Camp flyer with distressed white headline over a football field at dusk, with camp dates and location"
+        }
+      },
+      {
+        "slug": "titans-vet-night-flyer",
+        "title": "Titans Vet Night",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_titans_vetnight.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Military appreciation Vet Night flyer with a tank and football, game date and ticket prices"
+        }
+      },
+      {
+        "slug": "titans-game-night-flyer",
+        "title": "Titans Game Night",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_titans_gamenight.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Black Game Night flyer with Titans lettering, playing card and bingo graphics, date, location and details"
+        }
+      },
+      {
+        "slug": "youth-football-flyer",
+        "title": "Youth football matchup",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_westelite.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Game flyer showing two helmets facing off: Midwest Elite Outlaws versus Springfield Raiders, with kickoff time and gate fee"
+        }
+      },
+      {
+        "slug": "politics-of-education-save-the-date",
+        "title": "Save the Date: The Politics of Education",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_sonia_savethedate.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Save the date poster with a speaker's name in tall blue type over a list of words, and a photo of the speaker"
+        }
+      },
+      {
+        "slug": "my-womb-is-a-dance-poster",
+        "title": "My Womb Is a Dance",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_sonia_womb.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Mint green poem poster with hand-cut words swirling around an illustrated woman's face"
+        }
+      },
+      {
+        "slug": "black-studies-speaker-series-flyer",
+        "title": "Black Studies Speaker Series",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_blks_gspeaker.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Multi-panel red, yellow and black flyer for a week of UMKC Black Studies talks with speaker photos and dates"
+        }
+      },
+      {
+        "slug": "last-nights-regret-valentines-flyer",
+        "title": "Last Night's Regret Valentine's show",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_band_lnr.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Black and white concert flyer for Last Night's Regret upcoming Valentine's Day shows with a band photo"
+        }
+      },
+      {
+        "slug": "common-sense-speaker-poster",
+        "title": "Common: Sense and Knowledge",
+        "category": "Flyers and posters",
+        "image": {
+          "src": "/images/design/flyers_apc_common.png",
+          "width": 600,
+          "height": 600,
+          "alt": "Black and white typographic poster of a guest speaker built from words, with event date, time and ticket info"
+        }
+      },
+      {
+        "slug": "cultivating-craft-business-card",
+        "title": "Cultivating Craft business card",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/stationery_bc_cultivatingcraft.png",
+          "width": 500,
+          "height": 407,
+          "alt": "Front and back of the Cultivating Craft business card with green, red, pink and blue chevrons on black and a QR code"
+        }
+      },
+      {
+        "slug": "titans-business-card",
+        "title": "Kansas City Titans business card",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/stationery_bc_titans.png",
+          "width": 500,
+          "height": 407,
+          "alt": "Titans business card front and back: We Want You recruiting message with the mascot and a football field"
+        }
+      },
+      {
+        "slug": "titans-event-ticket",
+        "title": "Kansas City Titans ticket",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/stationery_tickets_titans.png",
+          "width": 500,
+          "height": 300,
+          "alt": "Admit One 2017 season ticket for women's tackle football with the Titans logo and a $10 price"
+        }
+      },
+      {
+        "slug": "chairletto-brochure",
+        "title": "Chair-letto brochure",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/stationery_br_chairletto.png",
+          "width": 500,
+          "height": 407,
+          "alt": "Black, white and red tri-fold brochure for Chair-letto exercise classes with a dancer silhouette"
+        }
+      },
+      {
+        "slug": "chairletto-business-card",
+        "title": "Chair-letto business card",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/stationery_bc_chairletto.png",
+          "width": 500,
+          "height": 407,
+          "alt": "Black and white business card for Chair-letto exercise classes"
+        }
+      },
+      {
+        "slug": "umkc-black-studies-brochure",
+        "title": "UMKC Black Studies brochure",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/stationery_br_umkcbsp.png",
+          "width": 500,
+          "height": 407,
+          "alt": "Blue and yellow brochure for the UMKC Black Studies Program with course list, faculty photos and campus building"
+        }
+      },
+      {
+        "slug": "georgic-book-cover",
+        "title": "Georgic book cover",
+        "category": "Stationery and print",
+        "image": {
+          "src": "/images/design/cards_bookcover.png",
+          "width": 616,
+          "height": 474,
+          "alt": "Yellow and gray book cover for Georgic: Stories, with text, a birdcage and a portrait of the author"
+        }
+      },
+      {
+        "slug": "owl-birthday-card",
+        "title": "Owl birthday card",
+        "category": "Cards and invitations",
+        "image": {
+          "src": "/images/design/cards_owlbirthday.png",
+          "width": 616,
+          "height": 474,
+          "alt": "Birthday card reading Owl be the first to wish you a happy birthday, with a colorful painted owl"
+        }
+      },
+      {
+        "slug": "graduation-party-announcement",
+        "title": "Graduation party save the date",
+        "category": "Cards and invitations",
+        "image": {
+          "src": "/images/design/cards_gradAnn.png",
+          "width": 616,
+          "height": 474,
+          "alt": "Graduation party save the date with two photos of the graduate, one in a cap and one in traditional dress"
+        }
+      },
+      {
+        "slug": "wedding-save-the-date",
+        "title": "Wedding save the date",
+        "category": "Cards and invitations",
+        "image": {
+          "src": "/images/design/cards_sarastd.png",
+          "width": 616,
+          "height": 474,
+          "alt": "Wedding save the date card with a photo of the couple framed by white snowflake cutouts"
+        }
+      },
+      {
+        "slug": "concert-all-access-pass",
+        "title": "Concert all access pass",
+        "category": "Cards and invitations",
+        "image": {
+          "src": "/images/design/cards_allacess.png",
+          "width": 616,
+          "height": 474,
+          "alt": "APC concert all access pass with performer photos and the event date"
+        }
+      }
+    ]
+  },
+  "clients": {
+    "title": "Clients",
+    "intro": "A few of the organizations I've designed for.",
+    "items": [
+      "Kansas City Titans",
+      "UMKC School of Law",
+      "UMKC Black Studies Program",
+      "Activity and Program Council",
+      "Critical Social Change Project",
+      "Association for Women of Color",
+      "Last Night's Regret",
+      "Chair-letto"
+    ]
+  },
+  "contact": {
+    "title": "Request a design",
+    "intro": "Tell me about your project, your timeline and where the design will be used. I'll get back to you within two business days.",
+    "reasons": [
+      "Logo or branding",
+      "Print or stationery",
+      "Flyer or poster",
+      "Cards or invitations",
+      "Something else"
+    ]
+  }
+}

@@ -1,79 +1,38 @@
 {
-  "name": "portfolio-bulma-website",
-  "description": "Showcase of portfolio and cultivating craft organization",
+  "name": "cultivating-craft",
+  "version": "2.0.0",
+  "description": "Cultivating Craft: tech and art studio sites served from one Express app by subdomain",
+  "private": true,
   "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": "22.x"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/b3nitajo/portfolio-bulma-website.git"
   },
-  "author": "Benita-Jones",
+  "author": "Benita Jones",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/b3nitajo/portfolio-bulma-website/issues"
-  },
-  "version": "1.0.0",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "css-build": "node-sass app/_sass/main.scss app/public/css/main.css",
-    "css-deploy": "npm run css-build && npm run css-postcss",
-    "css-postcss": "postcss --use autoprefixer --output app/css/main.css app/public/css/main.css",
-    "css-watch": "npm run css-build -- --watch",
-    "deploy": "npm run css-deploy && npm run js-build",
-    "js-build": "babel app/_javascript/main.js --out-dir app/public/lib/main.js",
-    "js-watch": "npm run js-build -- --watch",
-    "start": "source .env; node server.js --parallel css-watch js-watch"
+    "build": "npm run build:css",
+    "build:css": "sass --load-path=node_modules --style=compressed --no-source-map --quiet-deps --silence-deprecation=import assets/scss/main.scss public/css/main.css",
+    "watch:css": "sass --load-path=node_modules --watch assets/scss/main.scss public/css/main.css",
+    "dev": "npm run build:css && node --watch --env-file-if-exists=.env server.js",
+    "start": "node server.js",
+    "test": "npm run build:css && node --test"
   },
-  "_from": "bulma-start",
-  "_id": "bulma-start@0.0.3",
-  "_inBundle": true,
-  "_integrity": "sha512-LJchFdLKUAavS4c8qELN+5FoOicttX8fi1+M2mLZQyf+ru8tcooqQ3j9kdJq1p/FeVyfOLi4vtXP1b3k4tQdtA==",
-  "_location": "/bulma-start",
-  "_phantomChildren": {},
-  "_requested": {
-    "type": "tag",
-    "registry": true,
-    "raw": "bulma-start",
-    "name": "bulma-start",
-    "escapedName": "bulma-start",
-    "rawSpec": "",
-    "saveSpec": null,
-    "fetchSpec": ""
-  },
-  "_requiredBy": [
-    "#USER",
-    "/"
-  ],
-  "_resolved": "https://registry.npmjs.org/bulma-start/-/bulma-start-0.0.3.tgz",
-  "_shasum": "cca27a954506fe59df137ea676045173aac54894",
-  "_spec": "bulma-start",
-  "_where": "/Users/bjones/Desktop",
-  "deprecated": false,
-  "devDependencies": {
-    "autoprefixer": "^9.4.7",
-    "babel-cli": "^6.26.0",
-    "babel-preset-env": "^1.7.0",
-    "babel-preset-es2015-ie": "^6.7.0",
-    "bulma": "^0.7.2",
-    "node-sass": "^4.13.1",
-    "npm-run-all": "^4.1.5",
-    "postcss-cli": "^6.1.1"
-  },
-  "keywords": [
-    "sass",
-    "bulma",
-    "css",
-    "start"
-  ],
   "dependencies": {
-    "dotenv": "^8.2.0",
-    "email": "^0.2.6",
-    "express": "^4.17.3",
-    "moment": "^2.29.4",
-    "mysql": "^2.18.1",
-    "mysql2": "^2.1.0",
-    "nodemailer": "^6.6.1",
-    "path": "^0.12.7",
-    "requirejs": "^2.3.6",
-    "sequelize": "^5.21.3"
+    "@fontsource/oswald": "^5.3.1",
+    "compression": "^1.8.2",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "nodemailer": "^10.6.7"
+  },
+  "devDependencies": {
+    "bulma": "^1.0.4",
+    "sass": "^1.109.0"
   }
 }

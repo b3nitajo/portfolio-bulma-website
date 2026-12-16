@@ -1,0 +1,31 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<nav class="container breadcrumb-wrap" aria-label="Breadcrumb">
+  <ol class="crumbs">
+    <li><a href="/work"><%= site.work.title %></a></li>
+    <li><a href="/work/<%= item.slug %>" aria-current="page"><%= item.title %></a></li>
+  </ol>
+</nav>
+<article class="section container work-detail">
+  <div class="columns is-variable is-8">
+    <div class="column is-7">
+      <figure>
+        <img src="<%= item.image.src %>" alt="<%= item.image.alt %>" width="<%= item.image.width %>" height="<%= item.image.height %>">
+      </figure>
+    </div>
+    <div class="column">
+      <p class="tile-category"><%= item.category %></p>
+      <h1 class="title is-2"><%= item.title %></h1>
+      <p class="lead"><%= item.summary %></p>
+      <% if (item.tags) { %>
+        <h2 class="title is-6 mt-5">Built with</h2>
+        <ul class="tags" role="list"><% item.tags.forEach(function (t) { %><li class="tag"><%= t %></li><% }) %></ul>
+      <% } %>
+      <div class="buttons mt-5">
+        <% if (item.demo) { %><a class="button is-primary" href="<%= item.demo %>" rel="noopener">Try the app<span class="is-sr-only">: <%= item.title %></span></a><% } %>
+        <% if (item.repo) { %><a class="button is-dark" href="<%= item.repo %>" rel="noopener">Source code on GitHub<span class="is-sr-only">: <%= item.title %></span></a><% } %>
+      </div>
+    </div>
+  </div>
+</article>
+<%- include('../partials/footer') %>

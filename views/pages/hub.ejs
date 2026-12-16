@@ -1,0 +1,21 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<section class="hero is-black is-medium hub-hero" aria-labelledby="hub-title">
+  <div class="hero-body container has-text-centered">
+    <p class="eyebrow"><%= site.hero.eyebrow %></p>
+    <h1 id="hub-title" class="title is-1 shimmer"><%= site.hero.title %></h1>
+    <p class="subtitle"><%= site.hero.body %></p>
+  </div>
+</section>
+<section class="section container" aria-label="Choose a studio">
+  <ul class="doors" role="list">
+    <% site.doors.forEach(function (door) { const s = sites[door.site]; %>
+      <li class="door door-<%= door.site %>">
+        <h2 class="title is-3"><a href="<%= crossSiteUrl(door.site, '/') %>"><%= s.brand.name %></a></h2>
+        <p><%= door.body %></p>
+        <p class="door-cta" aria-hidden="true">Enter <span>&rarr;</span></p>
+      </li>
+    <% }) %>
+  </ul>
+</section>
+<%- include('../partials/footer') %>

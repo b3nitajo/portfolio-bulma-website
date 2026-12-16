@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js theme-light site-<%= site.id %>" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  <link rel="canonical" href="<%= canonical %>">
+  <% if (typeof noindex !== 'undefined' && noindex) { %><meta name="robots" content="noindex"><% } %>
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="<%= site.brand.name %>">
+  <meta property="og:title" content="<%= title %>">
+  <meta property="og:description" content="<%= description %>">
+  <meta property="og:url" content="<%= canonical %>">
+  <meta property="og:image" content="<%= site.origin %><%= (typeof ogImage !== 'undefined' && ogImage) || site.brand.ogImage %>">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/images/favcon.png">
+  <link rel="apple-touch-icon" href="/images/logo512.png">
+  <link rel="preload" href="/fonts/oswald-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/main.js" defer></script>
+  <% if (typeof ld !== 'undefined' && ld) { %><script type="application/ld+json"><%- jsonLd(ld) %></script><% } %>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
