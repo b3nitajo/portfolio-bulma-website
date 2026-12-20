@@ -12,7 +12,7 @@
       "height": 150
     },
     "tagline": "E-commerce, web apps and integrations for businesses and organizations of any size.",
-    "description": "Custom e-commerce storefronts (Four51, Shopify, MarcomCentral, DB Commerce), web applications, API and AI search integrations, and accessibility work from Cultivating Craft LLC.",
+    "description": "Custom e-commerce storefronts (Four51, Shopify, MarcomCentral, DB Commerce), web applications, API, ERP and AI search integrations, and accessibility work from Cultivating Craft LLC.",
     "ogImage": "/images/tech/preview_cultivate.png"
   },
   "nav": [
@@ -57,12 +57,17 @@
       "highlights": [
         "Custom Four51 storefront solutions for complex business needs: catalog visibility, product and purchase options, and user hierarchies",
         "New features integrated with each platform's existing features, so they work with the tools teams already use",
+        "Mobile-responsive storefront front ends built with AngularJS, Bootstrap, Underscore.js and jQuery",
         "Product reviews with comments, customer photo uploads and average size ratings",
         "Custom features and theme edits for Shopify stores",
         "DB Commerce storefront builds"
       ],
       "stack": [
         "Four51",
+        "AngularJS",
+        "Bootstrap",
+        "Underscore.js",
+        "jQuery",
         "Shopify",
         "Liquid",
         "DB Commerce",
@@ -92,14 +97,17 @@
     {
       "slug": "integrations",
       "name": "APIs, integrations and AI search",
-      "summary": "Connect your site to the services you rely on, and help customers find the right product faster.",
+      "summary": "Connect your storefront or site to the systems you rely on, including ERPs and databases, and help customers find the right product faster.",
       "highlights": [
         "Semantic, AI-powered search that understands what shoppers mean, not just the words they type",
-        "Features built on Google APIs",
-        "Custom APIs that connect storefronts and apps to other systems"
+        "Custom APIs that read and write to SQL databases",
+        "Back-end integrations between commerce platforms and ERP systems",
+        "Features built on Google APIs"
       ],
       "stack": [
         "REST APIs",
+        "SQL",
+        "ERP integration",
         "Google APIs",
         "AI semantic search",
         "Node.js",
@@ -196,10 +204,14 @@
           "HTML5",
           "CSS3",
           "JavaScript",
+          "AngularJS",
           "React",
+          "jQuery",
+          "Underscore.js",
           "Liquid",
+          "Bootstrap",
           "Bulma",
-          "Bootstrap"
+          "Responsive design"
         ]
       },
       {
@@ -208,6 +220,7 @@
           "Node.js",
           "Express",
           "REST APIs",
+          "SQL",
           "MySQL",
           "MongoDB",
           "Firebase"
@@ -216,6 +229,7 @@
       {
         "group": "Integrations and AI",
         "items": [
+          "ERP integration",
           "Google APIs",
           "Custom APIs",
           "AI semantic search"
