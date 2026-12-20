@@ -47,7 +47,13 @@ function forPage(site, page, extra = {}) {
       itemListElement: site.services.map((s, i) => ({
         '@type': 'ListItem',
         position: i + 1,
-        item: { '@type': 'Service', name: s.name, description: s.summary, provider: { '@id': `${site.origin}/#org` } },
+        item: {
+          '@type': 'Service',
+          name: s.name,
+          description: s.summary,
+          provider: { '@id': `${site.origin}/#org` },
+          ...(s.stack ? { keywords: s.stack.join(', ') } : {}),
+        },
       })),
     });
   }

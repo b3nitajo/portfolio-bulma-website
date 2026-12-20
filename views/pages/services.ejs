@@ -1,26 +1,75 @@
 <%- include('../partials/head') %>
 <%- include('../partials/header') %>
+<% const detailed = site.services.some(function (s) { return s.highlights; }); %>
 <section class="page-header">
   <div class="container">
-    <h1 class="title is-1">Services</h1>
+    <h1 class="title is-1"><%= detailed ? 'Services and expertise' : 'Services' %></h1>
     <p class="subtitle"><%= site.brand.tagline %></p>
   </div>
 </section>
+<% if (detailed) { %>
+<nav class="container service-jump" aria-label="Services on this page">
+  <ul class="category-links" role="list">
+    <% site.services.forEach(function (s) { %><li><a href="#<%= s.slug %>"><%= s.name %></a></li><% }) %>
+    <% if (site.stack) { %><li><a href="#stack"><%= site.stack.title %></a></li><% } %>
+  </ul>
+</nav>
+<% } %>
 <section class="section container">
-  <ul class="service-list" role="list">
+  <ul class="service-list<%= detailed ? ' is-detailed' : '' %>" role="list">
     <% site.services.forEach(function (s) { %>
       <li id="<%= s.slug %>">
-        <article class="service-card">
-          <h2 class="title is-4"><%= s.name %></h2>
-          <p><%= s.summary %></p>
-          <h3 class="is-sr-only">Includes</h3>
-          <ul class="check-list">
-            <% s.points.forEach(function (p) { %><li><%= p %></li><% }) %>
-          </ul>
+        <article class="service-card" aria-labelledby="<%= s.slug %>-title">
+          <h2 class="title is-4" id="<%= s.slug %>-title"><%= s.name %></h2>
+          <p class="service-summary"><%= s.summary %></p>
+          <% if (s.highlights) { %>
+            <div class="service-detail">
+              <div>
+                <h3 class="service-label"><%= s.highlightsLabel || "What's included" %></h3>
+                <ul class="check-list">
+                  <% s.highlights.forEach(function (h) { %><li><%= h %></li><% }) %>
+                </ul>
+              </div>
+              <% if (s.stack) { %>
+              <div>
+                <h3 class="service-label">Tech stack</h3>
+                <ul class="tags" role="list">
+                  <% s.stack.forEach(function (t) { %><li class="tag"><%= t %></li><% }) %>
+                </ul>
+              </div>
+              <% } %>
+            </div>
+          <% } else { %>
+            <h3 class="is-sr-only">Includes</h3>
+            <ul class="check-list">
+              <% s.points.forEach(function (p) { %><li><%= p %></li><% }) %>
+            </ul>
+          <% } %>
         </article>
       </li>
     <% }) %>
   </ul>
-  <p class="mt-5"><a class="button is-primary is-medium" href="/contact"><%= site.contact.title %></a></p>
+</section>
+<% if (site.stack) { %>
+<section class="section section-alt" aria-labelledby="stack">
+  <div class="container">
+    <h2 id="stack" class="title is-2"><%= site.stack.title %></h2>
+    <dl class="stack-grid">
+      <% site.stack.groups.forEach(function (g) { %>
+        <div>
+          <dt><%= g.group %></dt>
+          <dd><%= g.items.join(', ') %></dd>
+        </div>
+      <% }) %>
+    </dl>
+  </div>
+</section>
+<% } %>
+<section class="section cta-band" aria-labelledby="cta-title">
+  <div class="container has-text-centered">
+    <h2 id="cta-title" class="title is-2"><%= site.contact.title %></h2>
+    <p class="mb-5"><%= site.clients.intro || site.contact.intro %></p>
+    <a class="button is-black is-medium" href="/contact">Get in touch</a>
+  </div>
 </section>
 <%- include('../partials/footer') %>
