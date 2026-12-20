@@ -190,12 +190,16 @@
     "title": "Tech stack",
     "groups": [
       {
-        "group": "Commerce platforms",
+        "group": "Platforms",
         "items": [
           "Four51",
           "Shopify",
           "MarcomCentral",
-          "DB Commerce"
+          "DB Commerce",
+          "WordPress",
+          "Wix",
+          "Squarespace",
+          "Duda"
         ]
       },
       {
