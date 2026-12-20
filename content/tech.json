@@ -108,6 +108,7 @@
         "REST APIs",
         "SQL",
         "ERP integration",
+        "Power BI",
         "Google APIs",
         "AI semantic search",
         "Node.js",
@@ -209,10 +210,12 @@
           "CSS3",
           "JavaScript",
           "AngularJS",
+          "Angular",
           "React",
           "jQuery",
           "Underscore.js",
           "Liquid",
+          "Handlebars",
           "Bootstrap",
           "Bulma",
           "Responsive design"
@@ -234,6 +237,7 @@
         "group": "Integrations and AI",
         "items": [
           "ERP integration",
+          "Power BI",
           "Google APIs",
           "Custom APIs",
           "AI semantic search"
