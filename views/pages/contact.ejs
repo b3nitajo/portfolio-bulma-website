@@ -45,7 +45,7 @@
 
         <div class="field">
           <label class="label" for="email"><%= fields.email %></label>
-          <p class="help" id="email-hint">I'll only use this to reply to you.</p>
+          <p class="help" id="email-hint">Used only to reply to you.</p>
           <% if (errors.email) { %><p class="help is-danger" id="email-error"><%= errors.email %></p><% } %>
           <div class="control">
             <input class="input<%= errors.email ? ' is-danger' : '' %>" id="email" name="email" type="email" autocomplete="email" required maxlength="254" value="<%= values.email || '' %>"<%- invalid('email') %><%- describedBy('email', true) %>>
@@ -67,7 +67,7 @@
 
         <div class="field">
           <label class="label" for="message"><%= fields.message %></label>
-          <p class="help" id="message-hint">Goals, timeline and budget help me give you a useful answer.</p>
+          <p class="help" id="message-hint">Goals, timeline and budget help us give you a useful answer.</p>
           <% if (errors.message) { %><p class="help is-danger" id="message-error"><%= errors.message %></p><% } %>
           <div class="control">
             <textarea class="textarea<%= errors.message ? ' is-danger' : '' %>" id="message" name="message" rows="7" required maxlength="5000"<%- invalid('message') %><%- describedBy('message', true) %>><%= values.message || '' %></textarea>
@@ -89,9 +89,9 @@
     <aside class="column is-offset-1" aria-labelledby="other-ways">
       <h2 id="other-ways" class="title is-5">What happens next</h2>
       <ol class="steps">
-        <li>I read your message and reply within two business days.</li>
-        <li>We schedule a short call to talk through goals and scope.</li>
-        <li>You get a written proposal with timeline and cost.</li>
+        <li>Your message is reviewed and answered within two business days.</li>
+        <li>A short call to talk through goals and scope.</li>
+        <li>A written proposal with timeline and cost.</li>
       </ol>
     </aside>
   </div>

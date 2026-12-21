@@ -326,3 +326,38 @@ main:focus { outline: none; }
   .tile-card, .service-card, .door { border: 1px solid CanvasText; }
   .shimmer { -webkit-text-fill-color: CanvasText; }
 }
+
+// Detailed services (tech): one service per row, experience beside its stack.
+.service-jump { padding: 1.5rem 1.5rem 0; }
+.service-list.is-detailed { grid-template-columns: 1fr; }
+.service-list li[id] { scroll-margin-top: 1rem; }
+.service-summary { font-size: 1.1rem; max-width: 48rem; }
+.service-detail {
+  display: grid;
+  gap: 1.5rem 3rem;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  margin-top: 1.25rem;
+}
+@media (max-width: 768px) { .service-detail { grid-template-columns: 1fr; } }
+.service-label {
+  font-family: var(--cc-heading-font);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+.stack-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.stack-grid dt { font-family: var(--cc-heading-font); font-weight: 500; text-transform: uppercase; margin-bottom: 0.25rem; }
+
+// About with portrait (tech home)
+.about-photo img {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  border-bottom: 6px solid var(--cc-accent);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+.about-name { font-family: var(--cc-heading-font); font-size: 1.75rem; font-weight: 500; text-transform: uppercase; color: #0a0a0a; }
+.about-role { color: #444; margin-bottom: 1.25rem; }

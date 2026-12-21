@@ -11,8 +11,8 @@
       "width": 500,
       "height": 150
     },
-    "tagline": "Accessible, modern web apps for small businesses and organizations.",
-    "description": "Full stack web development, e-commerce, accessibility remediation and ongoing site care from Cultivating Craft LLC.",
+    "tagline": "E-commerce, web apps and integrations for businesses and organizations of any size.",
+    "description": "Custom e-commerce storefronts (Four51, Shopify, MarcomCentral, DB Commerce), web applications, API, ERP and AI search integrations, and accessibility work from Cultivating Craft LLC.",
     "ogImage": "/images/tech/preview_cultivate.png"
   },
   "nav": [
@@ -25,8 +25,9 @@
       "label": "Services"
     },
     {
-      "href": "/work",
-      "label": "Work"
+      "site": "hub",
+      "href": "/about",
+      "label": "About"
     },
     {
       "href": "/contact",
@@ -36,258 +37,247 @@
   "hero": {
     "eyebrow": "Breaking down barriers by",
     "title": "Building the web for everyone",
-    "body": "I'm Benita Jones, a full stack developer and founder of Cultivating Craft LLC. I design and build fast, accessible websites and web apps, and I keep them running after launch.",
+    "body": "Cultivating Craft helps businesses and organizations with their technology needs, from creating custom features for an existing site to building a new one from the ground up. Deep e-commerce experience, including Four51, MarcomCentral and Shopify storefronts integrated with ERP systems, gives your project a head start.",
     "cta": {
       "href": "/contact",
       "label": "Start a project"
     },
     "secondary": {
-      "href": "/work",
-      "label": "See my work"
+      "href": "/services",
+      "label": "Services and tech stack"
     }
   },
   "about": {
     "title": "About",
-    "paragraphs": [
-      "I studied at the University of Kansas and the University of Missouri-Kansas City, where I picked up a love for programming in HTML, CSS and JavaScript.",
-      "I've built variable data solutions that streamline marketing materials, managed more than 30 e-commerce sites, shipped new features and provided ongoing technical support."
-    ]
+    "paragraphs": []
   },
-  "skills": [
+  "services": [
     {
-      "group": "Front end",
-      "items": [
+      "slug": "ecommerce",
+      "name": "E-commerce and B2B storefronts",
+      "summary": "Custom storefront solutions on the platforms businesses already use, built around complex catalogs, buyers and purchasing rules.",
+      "highlights": [
+        "Custom Four51 storefront solutions for complex business needs: catalog visibility, product and purchase options, and user hierarchies",
+        "Role-based front-end architectures that tailor permissions, interfaces and workflows to each user's access level",
+        "New features integrated with each platform's existing features, so they work with the tools teams already use",
+        "Mobile-responsive storefront front ends built with AngularJS, Bootstrap, Underscore.js and jQuery",
+        "Product reviews with comments, customer photo uploads and average size ratings",
+        "Custom features and theme edits for Shopify stores",
+        "DB Commerce storefront builds"
+      ],
+      "stack": [
+        "Four51",
+        "AngularJS",
+        "Bootstrap",
+        "Underscore.js",
+        "jQuery",
+        "Shopify",
+        "Liquid",
+        "DB Commerce",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "highlightsLabel": "What I've built"
+    },
+    {
+      "slug": "organization-sites",
+      "name": "Websites for teams, clubs and nonprofits",
+      "summary": "Sites that don't sell products but still need to work hard: sports teams, clubs, nonprofit and community organizations.",
+      "highlights": [
+        "Schedules, rosters, events and news pages",
+        "Registration, volunteer, contact and donation forms",
+        "Sites your team can update without a developer",
+        "Accessible, mobile-friendly and search-ready"
+      ],
+      "stack": [
+        "WordPress",
+        "Wix",
+        "Squarespace",
+        "Duda",
         "HTML5",
         "CSS3",
+        "JavaScript"
+      ],
+      "highlightsLabel": "What's included"
+    },
+    {
+      "slug": "marketing-portals",
+      "name": "Marketing portals and print automation",
+      "summary": "Branded ordering portals and templates that let teams order on-brand marketing materials without a designer for every change.",
+      "highlights": [
+        "MarcomCentral portal UI customization",
+        "Variable data solutions that streamline marketing materials",
+        "Storefronts for print and promotional products"
+      ],
+      "stack": [
+        "MarcomCentral",
+        "FusionPro",
         "JavaScript",
-        "React",
-        "Bulma",
-        "Bootstrap",
-        "Accessibility (WCAG 2.2)"
-      ]
+        "CSS3"
+      ],
+      "highlightsLabel": "What I've built"
     },
     {
-      "group": "Back end",
-      "items": [
+      "slug": "integrations",
+      "name": "APIs, integrations and AI search",
+      "summary": "Connect your storefront or site to the systems you rely on, including ERPs and databases, and help customers find the right product faster.",
+      "highlights": [
+        "Semantic, AI-powered search that understands what shoppers mean, not just the words they type",
+        "Custom APIs that read and write to SQL databases",
+        "ERP integrations for Four51, MarcomCentral and Shopify that automate order fulfillment and inventory management",
+        "Features built on Google APIs"
+      ],
+      "stack": [
+        "REST APIs",
+        "SQL",
+        "ERP integration",
+        "Power BI",
+        "Google APIs",
+        "AI semantic search",
         "Node.js",
-        "Express",
-        "MySQL",
-        "MongoDB",
-        "Sequelize",
-        "Firebase"
-      ]
+        "Express"
+      ],
+      "highlightsLabel": "What I've built"
     },
-    {
-      "group": "Platforms",
-      "items": [
-        "GitHub",
-        "Heroku",
-        "WordPress",
-        "E-commerce",
-        "FusionPro"
-      ]
-    }
-  ],
-  "services": [
     {
       "slug": "web-apps",
       "name": "Custom web applications",
-      "summary": "Full stack apps built with Node.js, Express and React, from booking tools to inventory dashboards.",
-      "points": [
-        "Discovery and planning",
-        "Database and API design",
-        "Responsive, accessible front end",
-        "Deployment and hosting setup"
-      ]
-    },
-    {
-      "slug": "websites",
-      "name": "Business websites and e-commerce",
-      "summary": "Fast, search-friendly sites and online stores that are easy for you to update.",
-      "points": [
-        "SEO-ready structure and metadata",
-        "Online storefront setup",
-        "Contact and quote forms",
-        "Analytics"
-      ]
+      "summary": "Full stack apps for the jobs off-the-shelf software doesn't cover, from scheduling tools to internal dashboards.",
+      "highlights": [
+        "Planning, database and API design",
+        "Responsive, accessible front ends",
+        "Deployment, hosting and handoff"
+      ],
+      "stack": [
+        "Node.js",
+        "Express",
+        "React",
+        "MySQL",
+        "MongoDB",
+        "Firebase",
+        "Heroku"
+      ],
+      "highlightsLabel": "What's included"
     },
     {
       "slug": "accessibility",
       "name": "Accessibility audits and fixes",
-      "summary": "Make your site work with screen readers and keyboards, and meet WCAG 2.2 AA.",
-      "points": [
-        "Automated and manual audit",
+      "summary": "Make your site or store work with screen readers and keyboards, and meet WCAG 2.2 AA.",
+      "highlights": [
+        "Automated and manual audits",
         "Screen reader testing",
-        "Prioritized fix list",
-        "Remediation"
-      ]
+        "A prioritized fix list, then remediation"
+      ],
+      "stack": [
+        "WCAG 2.2",
+        "ARIA",
+        "Semantic HTML",
+        "axe"
+      ],
+      "highlightsLabel": "What's included"
     },
     {
       "slug": "care",
-      "name": "Site care and support",
-      "summary": "Updates, fixes and new features for sites you already have.",
-      "points": [
+      "name": "Documentation, training and support",
+      "summary": "Every custom feature comes with documented processes and staff training, so your team can maintain it with confidence. Ongoing updates and fixes are available too.",
+      "highlights": [
+        "Process documentation for each custom feature",
+        "Staff training for future maintenance",
         "Dependency and security updates",
-        "Bug fixes",
-        "Feature work",
-        "Monthly or as-needed plans"
-      ]
+        "Bug fixes and feature work",
+        "Monthly or as-needed support plans"
+      ],
+      "stack": [
+        "Git",
+        "GitHub",
+        "Heroku"
+      ],
+      "highlightsLabel": "What's included"
     }
   ],
-  "work": {
-    "title": "Development projects",
-    "intro": "A selection of applications I've designed and built. Each one links to its source code.",
-    "items": [
-      {
-        "slug": "deja-brew",
-        "title": "Deja Brew",
-        "category": "Web application",
-        "image": {
-          "src": "/images/tech/tech_dejabrew.png",
-          "width": 832,
-          "height": 488,
-          "alt": "Deja Brew home page with coffee imagery and navigation"
-        },
-        "summary": "A web app for coffee lovers: coffee history, brewing methods and ratings for local coffee shops.",
-        "tags": [
-          "React",
-          "Express",
-          "Node.js",
-          "MongoDB",
-          "Materialize"
-        ],
-        "repo": "https://github.com/b3nitajo/deja-brew"
-      },
-      {
-        "slug": "save-n-search",
-        "title": "Save N Search",
-        "category": "Web application",
-        "image": {
-          "src": "/images/tech/tech_savensearch.png",
-          "width": 600,
-          "height": 352,
-          "alt": "Save N Search book search results page"
-        },
-        "summary": "A React app on the Google Books API for finding your next book club pick and keeping a list of must-reads.",
-        "tags": [
-          "React",
-          "Express",
-          "Node.js",
-          "MongoDB",
-          "Bootstrap"
-        ],
-        "repo": "https://github.com/b3nitajo/google-bookSeach"
-      },
-      {
-        "slug": "bjs-tattoo-haven",
-        "title": "BJ's Tattoo Haven",
-        "category": "Small business template",
-        "image": {
-          "src": "/images/tech/tech_bjtattoo.png",
-          "width": 600,
-          "height": 352,
-          "alt": "BJ's Tattoo Haven landing page"
-        },
-        "summary": "A full stack scheduling and showcase template for small businesses such as tattoo studios.",
-        "tags": [
-          "Express",
-          "Handlebars",
-          "Node.js",
-          "Sequelize",
-          "Bulma"
-        ],
-        "repo": "https://github.com/b3nitajo/tattoo-haven"
-      },
-      {
-        "slug": "fuel-me-now",
-        "title": "Fuel Me Now",
-        "category": "Web application",
-        "image": {
-          "src": "/images/tech/tech_fuelmenow.png",
-          "width": 700,
-          "height": 411,
-          "alt": "Fuel Me Now order screen for gasoline delivery"
-        },
-        "summary": "Order gasoline delivered to your car when you're low on fuel and short on time.",
-        "tags": [
-          "Firebase",
-          "Node.js",
-          "Bootstrap"
-        ],
-        "repo": "https://github.com/b3nitajo/Fuel-Me-Now"
-      },
-      {
-        "slug": "bemazon",
-        "title": "Be-Mazon",
-        "category": "Command line app",
-        "image": {
-          "src": "/images/tech/tech_bemazon.png",
-          "width": 700,
-          "height": 305,
-          "alt": "Be-Mazon storefront running in a terminal"
-        },
-        "summary": "A command line storefront that takes customer orders and depletes stock from a MySQL inventory.",
-        "tags": [
-          "Node.js",
-          "Inquirer",
-          "MySQL"
-        ],
-        "repo": "https://github.com/b3nitajo/beMazon"
-      },
-      {
-        "slug": "cultivate-giphy",
-        "title": "Cultivate Giphy",
-        "category": "Front end app",
-        "image": {
-          "src": "/images/tech/tech_giphy.png",
-          "width": 600,
-          "height": 352,
-          "alt": "Cultivate Giphy page with topic buttons and GIF results"
-        },
-        "summary": "A dynamic page that calls the GIPHY API to search and display GIFs by topic.",
-        "tags": [
-          "JavaScript",
-          "jQuery",
-          "Bootstrap",
-          "REST API"
-        ],
-        "demo": "https://b3nitajo.github.io/GifTastic/",
-        "repo": "https://github.com/b3nitajo/GifTastic"
-      },
-      {
-        "slug": "trivia-game",
-        "title": "Trivia Game",
-        "category": "Front end app",
-        "image": {
-          "src": "/images/tech/tech_trivia.png",
-          "width": 832,
-          "height": 488,
-          "alt": "Disney trivia game question screen with countdown timer"
-        },
-        "summary": "A 10-question Disney trivia game with a 15-second timer on each question.",
-        "tags": [
-          "JavaScript",
-          "jQuery",
-          "Bootstrap"
-        ],
-        "demo": "https://b3nitajo.github.io/TriviaGame/",
-        "repo": "https://github.com/b3nitajo/TriviaGame"
-      }
-    ]
-  },
   "clients": {
-    "title": "Clients",
-    "intro": "Organizations I've built for or supported.",
+    "title": "Who I work with",
+    "intro": "Businesses and organizations of any size, from local shops to enterprise B2B buyers.",
     "items": []
   },
   "contact": {
     "title": "Start a project",
-    "intro": "Tell me a little about what you need and I'll get back to you within two business days.",
+    "intro": "Share a few details about your project and you'll hear back within two business days.",
     "reasons": [
+      "E-commerce or storefront work",
+      "Integration, API or AI search",
       "New website or web app",
       "Accessibility audit",
       "Help with an existing site",
       "Something else"
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "group": "Platforms",
+        "items": [
+          "Four51",
+          "Shopify",
+          "MarcomCentral",
+          "DB Commerce",
+          "WordPress",
+          "Wix",
+          "Squarespace",
+          "Duda"
+        ]
+      },
+      {
+        "group": "Front end",
+        "items": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "AngularJS",
+          "Angular",
+          "React",
+          "jQuery",
+          "Underscore.js",
+          "Liquid",
+          "Handlebars",
+          "Bootstrap",
+          "Bulma",
+          "Responsive design"
+        ]
+      },
+      {
+        "group": "Back end and data",
+        "items": [
+          "Node.js",
+          "Express",
+          "REST APIs",
+          "SQL",
+          "MySQL",
+          "MongoDB",
+          "Firebase"
+        ]
+      },
+      {
+        "group": "Integrations and AI",
+        "items": [
+          "ERP integration",
+          "Power BI",
+          "Google APIs",
+          "Custom APIs",
+          "AI semantic search"
+        ]
+      },
+      {
+        "group": "Quality and delivery",
+        "items": [
+          "WCAG 2.2 accessibility",
+          "SEO",
+          "Git and GitHub",
+          "Heroku"
+        ]
+      }
     ]
   }
 }

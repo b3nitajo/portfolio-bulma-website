@@ -42,7 +42,7 @@ test('subdomains render their own site', async () => {
 });
 
 test('every page has one h1, a skip link and a main landmark', async () => {
-  for (const [host, path] of [['tech.x', '/'], ['tech.x', '/services'], ['tech.x', '/work'], ['tech.x', '/contact'], ['tech.x', '/work/deja-brew'], ['art.x', '/work'], ['x', '/']]) {
+  for (const [host, path] of [['tech.x', '/'], ['tech.x', '/services'], ['tech.x', '/contact'], ['x', '/about'], ['art.x', '/work'], ['x', '/']]) {
     const html = await (await get(path, host)).text();
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${host}${path} h1 count`);
     assert.match(html, /class="skip-link" href="#main"/);
@@ -53,7 +53,7 @@ test('every page has one h1, a skip link and a main landmark', async () => {
 });
 
 test('portfolio is server-rendered as a list for SEO', async () => {
-  const html = await (await get('/work', 'tech.cultivating-craft.com')).text();
+  const html = await (await get('/work', 'art.cultivating-craft.com')).text();
   assert.match(html, /<ul class="tile-grid" role="list"/);
   assert.match(html, /<article class="tile-card/);
   assert.match(html, /"@type":"ItemList"/);
@@ -65,10 +65,29 @@ test('www and legacy paths redirect', async () => {
   assert.equal(apex.headers.get('location'), 'https://www.cultivating-craft.com/craft');
   const wwwCraft = await get('/craft', 'www.cultivating-craft.com');
   assert.equal(wwwCraft.headers.get('location'), '/');
-  const craft = await get('/craft', 'tech.cultivating-craft.com');
+  const craft = await get('/craft', 'art.cultivating-craft.com');
   assert.equal(craft.headers.get('location'), '/work');
   const contact = await get('/contact', 'www.cultivating-craft.com');
   assert.equal(contact.headers.get('location'), 'https://tech.cultivating-craft.com/contact');
+});
+
+test('tech folds work into services', async () => {
+  const work = await get('/work', 'tech.cultivating-craft.com');
+  assert.equal(work.status, 301);
+  assert.equal(work.headers.get('location'), '/services');
+  const item = await get('/work/deja-brew', 'tech.cultivating-craft.com');
+  assert.equal(item.headers.get('location'), '/services');
+  const html = await (await get('/services', 'tech.cultivating-craft.com')).text();
+  assert.match(html, /Four51/);
+  assert.match(html, /id="stack"/);
+  const sm = await (await get('/sitemap.xml', 'tech.cultivating-craft.com')).text();
+  assert.doesNotMatch(sm, /\/work/);
+  const techAbout = await get('/about', 'tech.cultivating-craft.com');
+  assert.equal(techAbout.headers.get('location'), 'https://www.cultivating-craft.com/about');
+  const hubSm = await (await get('/sitemap.xml', 'www.cultivating-craft.com')).text();
+  assert.match(hubSm, /www\.cultivating-craft\.com\/about/);
+  const home = await (await get('/', 'tech.cultivating-craft.com')).text();
+  assert.match(home, /href="https:\/\/www\.cultivating-craft\.com\/about"/);
 });
 
 test('sitemap and robots are per site', async () => {

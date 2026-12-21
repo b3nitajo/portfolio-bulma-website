@@ -22,9 +22,10 @@
       </li>
     <% }) %>
   </ul>
-  <p><a class="arrow-link" href="/services">All services and what's included</a></p>
+  <p><a class="arrow-link" href="/services"><%= site.stack ? 'Services, experience and tech stack' : "All services and what's included" %></a></p>
 </section>
 
+<% if (featured.length) { %>
 <section class="section section-alt" aria-labelledby="featured-title">
   <div class="container">
     <h2 id="featured-title" class="title is-2">Recent work</h2>
@@ -34,7 +35,25 @@
     <p><a class="arrow-link" href="/work">See all work</a></p>
   </div>
 </section>
+<% } %>
 
+<% if (site.stack) { %>
+<% if (site.stack) { %>
+<section class="section section-alt" aria-labelledby="stack-title">
+  <div class="container">
+    <h2 id="stack-title" class="title is-2"><%= site.stack.title %></h2>
+    <dl class="stack-grid">
+      <% site.stack.groups.forEach(function (g) { %>
+        <div>
+          <dt><%= g.group %></dt>
+          <dd><%= g.items.join(', ') %></dd>
+        </div>
+      <% }) %>
+    </dl>
+  </div>
+</section>
+<% } %>
+<% } else { %>
 <section class="section container" aria-labelledby="about-title">
   <div class="columns is-variable is-8">
     <div class="column is-7">
@@ -45,9 +64,10 @@
       <% if (site.about.resume) { %><p><a class="button is-dark" href="<%= site.about.resume.href %>"><%= site.about.resume.label %></a></p><% } %>
     </div>
     <div class="column">
-      <h3 class="title is-4">Skills</h3>
+      <% const groups = site.stack ? site.stack.groups : site.skills; %>
+      <h3 class="title is-4"><%= site.stack ? site.stack.title : 'Skills' %></h3>
       <dl class="skills">
-        <% site.skills.forEach(function (g) { %>
+        <% groups.forEach(function (g) { %>
           <dt><%= g.group %></dt>
           <dd><%= g.items.join(', ') %></dd>
         <% }) %>
@@ -55,6 +75,7 @@
     </div>
   </div>
 </section>
+<% } %>
 
 <% if (site.clients.items.length) { %>
 <section class="section section-alt" aria-labelledby="clients-title">

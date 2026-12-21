@@ -81,7 +81,7 @@ function createApp() {
     render(res, 'pages/home', {
       title: `${site.brand.name}: ${site.brand.tagline}`,
       description: site.brand.description,
-      featured: site.work.items.slice(0, 3),
+      featured: site.work ? site.work.items.slice(0, 3) : [],
       ld: seo.forPage(site, 'home'),
     });
   });
@@ -102,7 +102,24 @@ function createApp() {
     });
   });
 
-  app.get('/work', subOnly, (req, res) => {
+  // The About page lives on the hub; the studios link to it.
+  app.get('/about', (req, res, next) => {
+    const site = req.site;
+    if (!site.about || !site.about.person) {
+      return sites.hub.about ? res.redirect(301, crossSiteUrl('hub', req, '/about')) : next();
+    }
+    render(res, 'pages/about', {
+      title: `About | ${site.brand.name}`,
+      description: site.about.paragraphs[0],
+      ogImage: site.about.person.photo.src,
+      ld: seo.forPage(site, 'about'),
+    });
+  });
+
+  // Sites without a portfolio (tech) fold work into the services page.
+  const needsWork = (req, res, next) => (req.site.work ? next() : res.redirect(301, '/services'));
+
+  app.get('/work', subOnly, needsWork, (req, res) => {
     const site = req.site;
     render(res, 'pages/work', {
       title: `${site.work.title} | ${site.brand.name}`,
@@ -111,7 +128,7 @@ function createApp() {
     });
   });
 
-  app.get('/work/:slug', subOnly, (req, res, next) => {
+  app.get('/work/:slug', subOnly, needsWork, (req, res, next) => {
     const site = req.site;
     const item = site.work.items.find((i) => i.slug === req.params.slug && i.hasPage);
     if (!item) return next();
@@ -167,7 +184,7 @@ function createApp() {
   });
 
   app.get('/contact/thanks', subOnly, (req, res) => {
-    render(res, 'pages/thanks', { title: `Message sent | ${req.site.brand.name}`, description: req.site.contact.intro, noindex: true });
+    render(res, 'pages/thanks', { nextHref: req.site.work ? '/work' : '/services', title: `Message sent | ${req.site.brand.name}`, description: req.site.contact.intro, noindex: true });
   });
 
   app.get('/robots.txt', (req, res) => {
@@ -176,7 +193,9 @@ function createApp() {
 
   app.get('/sitemap.xml', (req, res) => {
     const site = req.site;
-    const paths = site.id === 'hub' ? ['/'] : ['/', '/services', '/work', '/contact', ...site.work.items.filter((i) => i.hasPage).map((i) => `/work/${i.slug}`)];
+    const paths = site.id === 'hub' ? ['/'] : ['/', '/services', '/contact'];
+    if (site.about && site.about.person) paths.push('/about');
+    if (site.work) paths.push('/work', ...site.work.items.filter((i) => i.hasPage).map((i) => `/work/${i.slug}`));
     const urls = paths.map((p) => `  <url><loc>${site.origin}${p}</loc></url>`).join('\n');
     res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
   });

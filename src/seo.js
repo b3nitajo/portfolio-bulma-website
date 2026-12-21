@@ -2,6 +2,16 @@
 
 // Builders for schema.org JSON-LD. Rendered into <script type="application/ld+json">.
 
+function founder(site) {
+  const person = site.about && site.about.person;
+  const node = { '@type': 'Person', name: person ? person.name : 'Benita Jones' };
+  if (person) {
+    node.jobTitle = person.title;
+    node.image = `${site.origin}${person.photo.src}`;
+  }
+  return node;
+}
+
 function organization(site) {
   return {
     '@type': 'ProfessionalService',
@@ -11,7 +21,7 @@ function organization(site) {
     description: site.brand.description,
     url: `${site.origin}/`,
     logo: `${site.origin}${site.brand.logo.src}`,
-    founder: { '@type': 'Person', name: 'Benita Jones' },
+    founder: founder(site),
   };
 }
 
@@ -47,7 +57,13 @@ function forPage(site, page, extra = {}) {
       itemListElement: site.services.map((s, i) => ({
         '@type': 'ListItem',
         position: i + 1,
-        item: { '@type': 'Service', name: s.name, description: s.summary, provider: { '@id': `${site.origin}/#org` } },
+        item: {
+          '@type': 'Service',
+          name: s.name,
+          description: s.summary,
+          provider: { '@id': `${site.origin}/#org` },
+          ...(s.stack ? { keywords: s.stack.join(', ') } : {}),
+        },
       })),
     });
   }
@@ -59,6 +75,9 @@ function forPage(site, page, extra = {}) {
     });
   }
   if (page === 'work-item') nodes.push(workItem(site, extra.item));
+  if (page === 'about') {
+    nodes.push({ '@type': 'AboutPage', name: `About ${site.brand.name}`, url: `${site.origin}/about`, mainEntity: founder(site) });
+  }
   if (page === 'contact') nodes.push({ '@type': 'ContactPage', name: site.contact.title, url: `${site.origin}/contact` });
   return graph(nodes);
 }

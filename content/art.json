@@ -29,6 +29,11 @@
       "label": "Work"
     },
     {
+      "site": "hub",
+      "href": "/about",
+      "label": "About"
+    },
+    {
       "href": "/contact",
       "label": "Contact"
     }
