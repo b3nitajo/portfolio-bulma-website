@@ -11,11 +11,20 @@
       "width": 500,
       "height": 150
     },
-    "tagline": "Web development and graphic design by Benita Jones.",
+    "tagline": "Web development and graphic design for businesses and organizations.",
     "description": "Cultivating Craft LLC offers web development and accessibility services, and graphic design for brands, events and print.",
     "ogImage": "/images/logo512.png"
   },
-  "nav": [],
+  "nav": [
+    {
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "href": "/about",
+      "label": "About"
+    }
+  ],
   "hero": {
     "eyebrow": "Welcome to",
     "title": "The Craft",
@@ -32,5 +41,24 @@
       "title": "Art",
       "body": "Logos, branding, flyers, stationery and cards."
     }
-  ]
+  ],
+  "about": {
+    "title": "About",
+    "person": {
+      "name": "Benita Jones",
+      "title": "Founder, Full Stack Developer and Graphic Designer",
+      "photo": {
+        "src": "/images/benita-jones.jpg",
+        "alt": "Portrait of Benita Jones",
+        "width": 360,
+        "height": 480
+      }
+    },
+    "paragraphs": [
+      "Benita Jones founded Cultivating Craft LLC to bring web development and graphic design under one roof, for businesses and organizations of every size.",
+      "On the technology side, she brings deep experience customizing enterprise and B2B commerce platforms, including custom Four51 storefront solutions for complex business rules, MarcomCentral portals, Shopify stores and integrations with ERP systems and SQL databases. She has managed more than 30 e-commerce sites and built variable data solutions that streamline marketing materials.",
+      "On the design side, she creates logos, brand identities, flyers, stationery and custom cards with Adobe Creative Suite for businesses, sports teams, universities and community organizations.",
+      "She studied at the University of Kansas and the University of Missouri-Kansas City. Every Cultivating Craft project is built to be accessible and easy to maintain from the start."
+    ]
+  }
 }

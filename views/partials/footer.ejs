@@ -9,7 +9,7 @@
       <% if (site.nav.length) { %>
       <nav class="column" aria-label="Footer">
         <ul class="footer-links" role="list">
-          <% site.nav.forEach(function (link) { %><li><a href="<%= link.href %>"><%= link.label %></a></li><% }) %>
+          <% site.nav.forEach(function (link) { %><li><a href="<%= link.site && link.site !== site.id ? crossSiteUrl(link.site, link.href) : link.href %>"><%= link.label %></a></li><% }) %>
         </ul>
       </nav>
       <% } %>

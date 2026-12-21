@@ -102,9 +102,12 @@ function createApp() {
     });
   });
 
-  app.get('/about', subOnly, (req, res, next) => {
+  // The About page lives on the hub; the studios link to it.
+  app.get('/about', (req, res, next) => {
     const site = req.site;
-    if (!site.about || !site.about.person) return next();
+    if (!site.about || !site.about.person) {
+      return sites.hub.about ? res.redirect(301, crossSiteUrl('hub', req, '/about')) : next();
+    }
     render(res, 'pages/about', {
       title: `About | ${site.brand.name}`,
       description: site.about.paragraphs[0],

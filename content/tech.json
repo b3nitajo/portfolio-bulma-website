@@ -25,6 +25,7 @@
       "label": "Services"
     },
     {
+      "site": "hub",
       "href": "/about",
       "label": "About"
     },
@@ -48,21 +49,7 @@
   },
   "about": {
     "title": "About",
-    "person": {
-      "name": "Benita Jones",
-      "title": "Founder and Full Stack Developer, Cultivating Craft LLC",
-      "photo": {
-        "src": "/images/benita-jones.jpg",
-        "alt": "Portrait of Benita Jones",
-        "width": 360,
-        "height": 480
-      }
-    },
-    "paragraphs": [
-      "Benita brings deep experience customizing enterprise and B2B commerce platforms, including custom Four51 storefront solutions for complex business rules, MarcomCentral portals, Shopify stores and integrations with ERP systems and SQL databases.",
-      "She has managed more than 30 e-commerce sites and built variable data solutions that streamline marketing materials. She studied at the University of Kansas and the University of Missouri-Kansas City.",
-      "Cultivating Craft works inside the platforms clients already use, or builds what they need from scratch, with accessibility and maintainability built in from the start."
-    ]
+    "paragraphs": []
   },
   "services": [
     {

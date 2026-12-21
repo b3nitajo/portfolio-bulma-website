@@ -21,8 +21,13 @@
         <% site.about.paragraphs.forEach(function (p) { %><p><%= p %></p><% }) %>
       </div>
       <div class="buttons mt-5">
-        <a class="button is-primary" href="/services">Services and tech stack</a>
-        <a class="button is-dark" href="/contact"><%= site.contact.title %></a>
+        <% if (site.id === 'hub') { %>
+          <a class="button is-primary" href="<%= crossSiteUrl('tech', '/services') %>">Tech services</a>
+          <a class="button is-danger" href="<%= crossSiteUrl('art', '/services') %>">Design services</a>
+        <% } else { %>
+          <a class="button is-primary" href="/services">Services</a>
+          <a class="button is-dark" href="/contact"><%= site.contact.title %></a>
+        <% } %>
       </div>
     </div>
   </div>
