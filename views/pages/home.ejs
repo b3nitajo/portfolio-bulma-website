@@ -37,6 +37,40 @@
 </section>
 <% } %>
 
+<% if (site.about.person) { const person = site.about.person; %>
+<section class="section section-alt" aria-labelledby="about-title">
+  <div class="container">
+    <div class="columns is-variable is-8 is-vcentered">
+      <div class="column is-4">
+        <figure class="about-photo">
+          <img src="<%= person.photo.src %>" alt="<%= person.photo.alt %>" width="<%= person.photo.width %>" height="<%= person.photo.height %>" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="column">
+        <h2 id="about-title" class="title is-2"><%= site.about.title %></h2>
+        <p class="about-name"><%= person.name %></p>
+        <p class="about-role"><%= person.title %></p>
+        <div class="content">
+          <% site.about.paragraphs.forEach(function (p) { %><p><%= p %></p><% }) %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<% if (site.stack) { %>
+<section class="section container" aria-labelledby="stack-title">
+  <h2 id="stack-title" class="title is-2"><%= site.stack.title %></h2>
+  <dl class="stack-grid">
+    <% site.stack.groups.forEach(function (g) { %>
+      <div>
+        <dt><%= g.group %></dt>
+        <dd><%= g.items.join(', ') %></dd>
+      </div>
+    <% }) %>
+  </dl>
+</section>
+<% } %>
+<% } else { %>
 <section class="section container" aria-labelledby="about-title">
   <div class="columns is-variable is-8">
     <div class="column is-7">
@@ -58,6 +92,7 @@
     </div>
   </div>
 </section>
+<% } %>
 
 <% if (site.clients.items.length) { %>
 <section class="section section-alt" aria-labelledby="clients-title">

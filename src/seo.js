@@ -2,6 +2,16 @@
 
 // Builders for schema.org JSON-LD. Rendered into <script type="application/ld+json">.
 
+function founder(site) {
+  const person = site.about && site.about.person;
+  const node = { '@type': 'Person', name: person ? person.name : 'Benita Jones' };
+  if (person) {
+    node.jobTitle = person.title;
+    node.image = `${site.origin}${person.photo.src}`;
+  }
+  return node;
+}
+
 function organization(site) {
   return {
     '@type': 'ProfessionalService',
@@ -11,7 +21,7 @@ function organization(site) {
     description: site.brand.description,
     url: `${site.origin}/`,
     logo: `${site.origin}${site.brand.logo.src}`,
-    founder: { '@type': 'Person', name: 'Benita Jones' },
+    founder: founder(site),
   };
 }
 

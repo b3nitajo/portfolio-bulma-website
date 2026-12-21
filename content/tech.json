@@ -32,7 +32,7 @@
   "hero": {
     "eyebrow": "Breaking down barriers by",
     "title": "Building the web for everyone",
-    "body": "I'm Benita Jones, founder of Cultivating Craft LLC. I help businesses and organizations of every size build and extend e-commerce storefronts, web apps and integrations that are fast, accessible and easy to run.",
+    "body": "Cultivating Craft builds and extends e-commerce storefronts, web applications and integrations for businesses and organizations of every size. Every project is fast, accessible and built to be easy to run.",
     "cta": {
       "href": "/contact",
       "label": "Start a project"
@@ -44,9 +44,20 @@
   },
   "about": {
     "title": "About",
+    "person": {
+      "name": "Benita Jones",
+      "title": "Founder and Full Stack Developer, Cultivating Craft LLC",
+      "photo": {
+        "src": "/images/benita-jones.jpg",
+        "alt": "Portrait of Benita Jones",
+        "width": 360,
+        "height": 480
+      }
+    },
     "paragraphs": [
-      "I'm a full stack developer with deep experience customizing enterprise and B2B commerce platforms. I've built storefront solutions for complex business rules, managed more than 30 e-commerce sites, and created variable data solutions that streamline marketing materials.",
-      "I studied at the University of Kansas and the University of Missouri-Kansas City. Whether you're a small shop or a large organization, I'll work inside the platform you already have or build what you need from scratch."
+      "Benita brings deep experience customizing enterprise and B2B commerce platforms, including custom Four51 storefront solutions for complex business rules, MarcomCentral portals, Shopify stores and integrations with ERP systems and SQL databases.",
+      "She has managed more than 30 e-commerce sites and built variable data solutions that streamline marketing materials. She studied at the University of Kansas and the University of Missouri-Kansas City.",
+      "Cultivating Craft works inside the platforms clients already use, or builds what they need from scratch, with accessibility and maintainability built in from the start."
     ]
   },
   "services": [
@@ -177,7 +188,7 @@
   },
   "contact": {
     "title": "Start a project",
-    "intro": "Tell me a little about what you need and I'll get back to you within two business days.",
+    "intro": "Share a few details about your project and you'll hear back within two business days.",
     "reasons": [
       "E-commerce or storefront work",
       "Integration, API or AI search",
