@@ -158,12 +158,14 @@
     },
     {
       "slug": "care",
-      "name": "Site care and support",
-      "summary": "Ongoing updates, fixes and new features for sites and storefronts you already have.",
+      "name": "Documentation, training and support",
+      "summary": "Every custom feature comes with documented processes and staff training, so your team can maintain it with confidence. Ongoing updates and fixes are available too.",
       "highlights": [
+        "Process documentation for each custom feature",
+        "Staff training for future maintenance",
         "Dependency and security updates",
         "Bug fixes and feature work",
-        "Monthly or as-needed plans"
+        "Monthly or as-needed support plans"
       ],
       "stack": [
         "Git",
