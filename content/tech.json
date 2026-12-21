@@ -37,7 +37,7 @@
   "hero": {
     "eyebrow": "Breaking down barriers by",
     "title": "Building the web for everyone",
-    "body": "Cultivating Craft builds and extends e-commerce storefronts, web applications and integrations for businesses and organizations of every size. Every project is fast, accessible and built to be easy to run.",
+    "body": "Cultivating Craft customizes B2B commerce platforms like Four51, MarcomCentral and Shopify, integrates them with ERP systems to automate order fulfillment and inventory, and builds role-based storefronts that adapt to each user's access level. Every project is fast, accessible and built for businesses and organizations of every size.",
     "cta": {
       "href": "/contact",
       "label": "Start a project"
@@ -58,6 +58,7 @@
       "summary": "Custom storefront solutions on the platforms businesses already use, built around complex catalogs, buyers and purchasing rules.",
       "highlights": [
         "Custom Four51 storefront solutions for complex business needs: catalog visibility, product and purchase options, and user hierarchies",
+        "Role-based front-end architectures that tailor permissions, interfaces and workflows to each user's access level",
         "New features integrated with each platform's existing features, so they work with the tools teams already use",
         "Mobile-responsive storefront front ends built with AngularJS, Bootstrap, Underscore.js and jQuery",
         "Product reviews with comments, customer photo uploads and average size ratings",
@@ -103,7 +104,7 @@
       "highlights": [
         "Semantic, AI-powered search that understands what shoppers mean, not just the words they type",
         "Custom APIs that read and write to SQL databases",
-        "Back-end integrations between platforms and ERP systems",
+        "ERP integrations for Four51, MarcomCentral and Shopify that automate order fulfillment and inventory management",
         "Features built on Google APIs"
       ],
       "stack": [
