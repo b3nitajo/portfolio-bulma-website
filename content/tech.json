@@ -81,6 +81,27 @@
       "highlightsLabel": "What I've built"
     },
     {
+      "slug": "organization-sites",
+      "name": "Websites for teams, clubs and nonprofits",
+      "summary": "Sites that don't sell products but still need to work hard: sports teams, clubs, nonprofit and community organizations.",
+      "highlights": [
+        "Schedules, rosters, events and news pages",
+        "Registration, volunteer, contact and donation forms",
+        "Sites your team can update without a developer",
+        "Accessible, mobile-friendly and search-ready"
+      ],
+      "stack": [
+        "WordPress",
+        "Wix",
+        "Squarespace",
+        "Duda",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "highlightsLabel": "What's included"
+    },
+    {
       "slug": "marketing-portals",
       "name": "Marketing portals and print automation",
       "summary": "Branded ordering portals and templates that let teams order on-brand marketing materials without a designer for every change.",
