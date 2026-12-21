@@ -75,6 +75,9 @@ function forPage(site, page, extra = {}) {
     });
   }
   if (page === 'work-item') nodes.push(workItem(site, extra.item));
+  if (page === 'about') {
+    nodes.push({ '@type': 'AboutPage', name: `About ${site.brand.name}`, url: `${site.origin}/about`, mainEntity: founder(site) });
+  }
   if (page === 'contact') nodes.push({ '@type': 'ContactPage', name: site.contact.title, url: `${site.origin}/contact` });
   return graph(nodes);
 }

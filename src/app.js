@@ -102,6 +102,17 @@ function createApp() {
     });
   });
 
+  app.get('/about', subOnly, (req, res, next) => {
+    const site = req.site;
+    if (!site.about || !site.about.person) return next();
+    render(res, 'pages/about', {
+      title: `About | ${site.brand.name}`,
+      description: site.about.paragraphs[0],
+      ogImage: site.about.person.photo.src,
+      ld: seo.forPage(site, 'about'),
+    });
+  });
+
   // Sites without a portfolio (tech) fold work into the services page.
   const needsWork = (req, res, next) => (req.site.work ? next() : res.redirect(301, '/services'));
 
@@ -180,6 +191,7 @@ function createApp() {
   app.get('/sitemap.xml', (req, res) => {
     const site = req.site;
     const paths = site.id === 'hub' ? ['/'] : ['/', '/services', '/contact'];
+    if (site.about && site.about.person) paths.push('/about');
     if (site.work) paths.push('/work', ...site.work.items.filter((i) => i.hasPage).map((i) => `/work/${i.slug}`));
     const urls = paths.map((p) => `  <url><loc>${site.origin}${p}</loc></url>`).join('\n');
     res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);

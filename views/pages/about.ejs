@@ -1,0 +1,30 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+<% const person = site.about.person; %>
+<section class="page-header">
+  <div class="container">
+    <h1 class="title is-1"><%= site.about.title %></h1>
+    <p class="subtitle"><%= site.brand.tagline %></p>
+  </div>
+</section>
+<section class="section container">
+  <div class="columns is-variable is-8">
+    <div class="column is-4">
+      <figure class="about-photo">
+        <img src="<%= person.photo.src %>" alt="<%= person.photo.alt %>" width="<%= person.photo.width %>" height="<%= person.photo.height %>">
+      </figure>
+    </div>
+    <div class="column">
+      <h2 class="about-name"><%= person.name %></h2>
+      <p class="about-role"><%= person.title %></p>
+      <div class="content">
+        <% site.about.paragraphs.forEach(function (p) { %><p><%= p %></p><% }) %>
+      </div>
+      <div class="buttons mt-5">
+        <a class="button is-primary" href="/services">Services and tech stack</a>
+        <a class="button is-dark" href="/contact"><%= site.contact.title %></a>
+      </div>
+    </div>
+  </div>
+</section>
+<%- include('../partials/footer') %>

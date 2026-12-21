@@ -25,6 +25,10 @@
       "label": "Services"
     },
     {
+      "href": "/about",
+      "label": "About"
+    },
+    {
       "href": "/contact",
       "label": "Contact"
     }

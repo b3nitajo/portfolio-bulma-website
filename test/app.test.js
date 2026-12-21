@@ -42,7 +42,7 @@ test('subdomains render their own site', async () => {
 });
 
 test('every page has one h1, a skip link and a main landmark', async () => {
-  for (const [host, path] of [['tech.x', '/'], ['tech.x', '/services'], ['tech.x', '/contact'], ['art.x', '/work'], ['x', '/']]) {
+  for (const [host, path] of [['tech.x', '/'], ['tech.x', '/services'], ['tech.x', '/contact'], ['tech.x', '/about'], ['art.x', '/work'], ['x', '/']]) {
     const html = await (await get(path, host)).text();
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${host}${path} h1 count`);
     assert.match(html, /class="skip-link" href="#main"/);
@@ -82,6 +82,9 @@ test('tech folds work into services', async () => {
   assert.match(html, /id="stack"/);
   const sm = await (await get('/sitemap.xml', 'tech.cultivating-craft.com')).text();
   assert.doesNotMatch(sm, /\/work/);
+  assert.match(sm, /\/about/);
+  const artAbout = await get('/about', 'art.cultivating-craft.com');
+  assert.equal(artAbout.status, 404);
 });
 
 test('sitemap and robots are per site', async () => {
